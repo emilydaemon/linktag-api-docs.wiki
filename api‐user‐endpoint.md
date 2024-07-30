@@ -1,3 +1,5 @@
+# /api/user
+
 `GET /api/user/$USER_ID`
 
 Example response:
