@@ -1,3 +1,4 @@
 - /api/user
+- /api/cover
 
-There is a second endpoint for tag data... I do not know what it is.
+There is an endpoint for tag data... I do not know what it is.
